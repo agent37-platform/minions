@@ -58,7 +58,7 @@ PENDING_INTERRUPTS: dict[str, str] = {}
 ACTIVE_TASKS_LOCK = threading.Lock()
 DEFAULT_INTERRUPT_REASON = "Stopped by user"
 
-ALLOWED_REASONING = {"none", "minimal", "low", "medium", "high", "xhigh"}
+ALLOWED_REASONING = {"none", "minimal", "low", "medium", "high", "xhigh", "max"}
 KNOWN_PROVIDER_PREFIXES = {
     "anthropic",
     "openai",
