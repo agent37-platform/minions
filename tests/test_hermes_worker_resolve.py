@@ -31,6 +31,12 @@ MANAGED_CFG = {
 }
 
 
+class ReasoningEffortTests(unittest.TestCase):
+    def test_max_survives_worker_settings_and_request_parsing(self):
+        self.assertEqual(hermes_worker._normalize_reasoning("max"), "max")
+        self.assertEqual(hermes_worker._parse_reasoning("max"), {"enabled": True, "effort": "max"})
+
+
 class ResolveModelProviderTest(unittest.TestCase):
     def test_explicit_custom_provider_honored_for_catalog_model(self):
         result = hermes_worker._resolve_model_provider(
